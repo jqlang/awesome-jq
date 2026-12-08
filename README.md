@@ -74,6 +74,7 @@ _jq-based JSON visualizers and explorers_.
 * [jqaas](https://github.com/captn3m0/jqaas) &ndash; jq as a service, an open HTTP endpoint that executes jq queries.
 * [jqp](https://github.com/sighrobot/jqp) &ndash; A free serverless proxy for filtering JSON and CSV data using jq.
 * [jqterm](https://jqterm.com) ([github](https://github.com/remy/jqterm)) &ndash; Online playground - "jq as a service"
+* [Operativez jq playground](https://operativez.ai/tools/jq-playground) &ndash; Runs real jq 1.8.2 compiled to WebAssembly in the browser, with -c, -r, -s and --arg flags.
 
 ### Desktop
 
