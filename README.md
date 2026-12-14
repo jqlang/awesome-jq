@@ -125,6 +125,7 @@ _Readings about jq_.
 * [Collection of jq recipes](https://remysharp.com/drafts/jq-recipes)
 * [Collection of interactive jq examples](https://ishan.page/blog/2023-11-06-jq-by-example/) &ndash; Dozens of interactive jq examples (and explanations) in the browser.
 * [Collection of jq oneliners](https://nntrn.github.io/jq-recipes/)
+* [jq cheat sheet](https://autocatsol.com/cheatsheets/jq-cheatsheet.html) &ndash; The filters that do most of the work with the output each one gives, the flags that change the shape, and four results that surprise people.
 
 ### Documentation browsers
 
