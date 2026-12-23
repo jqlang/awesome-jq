@@ -61,6 +61,7 @@ _jq-based JSON visualizers and explorers_.
 * [jqp](https://github.com/noahgorstein/jqp) &ndash; a TUI playground for exploring jq.
 * [jnv](https://github.com/ynqa/jnv) &ndash; interactive JSON filter using jq with navigation and autocompletion.
 * [jqunit](https://github.com/mrwilson/jqunit) &ndash; A test framework for JQ, written in Rust, on top of libjq.
+* [jqtrace](https://github.com/davidnussio/jqtrace) &ndash; A visual debugger for jq filters that shows which pipe dropped a record. Runs on jaq, also [in the browser](https://jq.dambox.ch/debugger).
 * [play](https://github.com/paololazzari/play) &ndash; A TUI playground to experiment with your favorite programs, such as grep, sed, awk, jq and yq.
 * [jqfmt](https://github.com/noperator/jqfmt) &ndash; A code beautifier for jq.
 
